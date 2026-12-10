@@ -1,8 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Joydeep Mullick
-
-### Data Analytics · Business Intelligence · Data Engineering · Software & Web Development
+![Joydeep Mullick — Developer and Data Portfolio](assets/profile-banner.svg)
 
 **Turning data into insights and ideas into useful applications.**
 
@@ -61,19 +59,23 @@ I enjoy cleaning and modelling data, uncovering business insights, building inte
 
 ## 🚀 Featured Projects
 
-| Project | What it demonstrates | Technologies |
-|---|---|---|
-| **[ShopSphere – E-Commerce Analytics](https://github.com/joydeepmullick6291-dot/ShopSphere-Ecommerce-Analytics-PowerBI)** | End-to-end sales, customer, returns and delivery analytics; ETL validation and six report pages | Power BI, DAX, Power Query, Excel |
-| **[AI Health Assistant](https://github.com/joydeepmullick6291-dot/AI-Health-Assistant)** | Healthcare-oriented assistant application with patient management and related workflows | Software Development, AI |
-| **[SQL Hospital Patient Management System](https://github.com/joydeepmullick6291-dot/SQL-Hospital-Patient-Management-System)** | Relational database design, SQL queries and hospital data management | SQL, MySQL |
-| **[Hotel Management System](https://github.com/joydeepmullick6291-dot/Hotel-Management-System)** | Application development for hotel operations | Java, OOP |
-| **[Restaurant Sales Analysis](https://github.com/joydeepmullick6291-dot/Restaurant-Sales-Analysis-PowerBI)** | Menu and meal-wise sales performance dashboard and business insights | Power BI, DAX, Excel |
-| **[Teachers’ Day Surprise Website](https://github.com/joydeepmullick6291-dot/teachers-day-surprise)** | Interactive, event-themed web experience | HTML, CSS, JavaScript |
+### Data Analytics & Business Intelligence
 
-### More Analytics Projects
+| Project | Focus |
+|---|---|
+| [ShopSphere – E-Commerce Analytics](https://github.com/joydeepmullick6291-dot/ShopSphere-Ecommerce-Analytics-PowerBI) | Six Power BI dashboards, 40 DAX measures, ETL and dimensional modelling |
+| [Restaurant Sales Analysis](https://github.com/joydeepmullick6291-dot/Restaurant-Sales-Analysis-PowerBI) | Sales performance and business insights |
+| [Sales Data Analysis](https://github.com/joydeepmullick6291-dot/Sales-Data-Analysis) | Python, Pandas and data visualization |
 
-- 📊 **[Sales Data Analysis](https://github.com/joydeepmullick6291-dot/Sales-Data-Analysis)** — Python-based sales exploration and data visualizations.
-- 🏥 **[Patient Management Dashboard](https://github.com/joydeepmullick6291-dot/Patient-Management-Dashboard)** — Patient data dashboard project.
+### Software, Databases & Web Development
+
+| Project | Focus |
+|---|---|
+| [AI Health Assistant](https://github.com/joydeepmullick6291-dot/AI-Health-Assistant) | Healthcare application and patient workflows |
+| [SQL Hospital Patient Management](https://github.com/joydeepmullick6291-dot/SQL-Hospital-Patient-Management-System) | MySQL, relational design and SQL analytics |
+| [Hotel Management System](https://github.com/joydeepmullick6291-dot/Hotel-Management-System) | Java application development |
+| [Patient Management Dashboard](https://github.com/joydeepmullick6291-dot/Patient-Management-Dashboard) | Patient data dashboard |
+| [Teachers’ Day Surprise Website](https://github.com/joydeepmullick6291-dot/teachers-day-surprise) | Interactive web development |
 
 ### 📈 ShopSphere Dashboard Spotlight
 
@@ -83,17 +85,15 @@ I enjoy cleaning and modelling data, uncovering business insights, building inte
 
 ---
 
-## 📊 GitHub Activity
+## 📊 Portfolio at a Glance
 
-<div align="center">
+| Public projects | Power BI report pages in ShopSphere | ShopSphere DAX measures |
+|:---:|:---:|:---:|
+| 8 | 6 | 40 |
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=joydeepmullick6291-dot&show_icons=true&theme=github_dark&hide_border=true)
+[Explore repositories](https://github.com/joydeepmullick6291-dot?tab=repositories) · [View native GitHub contribution activity](https://github.com/joydeepmullick6291-dot#contribution-activity)
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=joydeepmullick6291-dot&layout=compact&theme=github_dark&hide_border=true)
-
-</div>
-
-> GitHub statistics are provided by an external service and may occasionally be unavailable. Language statistics represent repository code, not overall proficiency.
+*Portfolio snapshot; live contribution activity is displayed by GitHub below this README.*
 
 ---
 
@@ -101,8 +101,8 @@ I enjoy cleaning and modelling data, uncovering business insights, building inte
 
 I'm interested in opportunities and collaborations across **data analytics, BI, data engineering, software development and web development**.
 
-- 🔗 [Explore my repositories](https://github.com/joydeepmullick6291-dot?tab=repositories)
-- 💬 [Connect through GitHub](https://github.com/joydeepmullick6291-dot)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-Connect-181717?style=for-the-badge&logo=github)](https://github.com/joydeepmullick6291-dot)
+[![Projects](https://img.shields.io/badge/Portfolio-View_Projects-0D9488?style=for-the-badge)](https://github.com/joydeepmullick6291-dot?tab=repositories)
 
 <div align="center">
   <sub>Building with data, code and curiosity.</sub>
